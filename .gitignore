@@ -1,0 +1,41 @@
+# Generated weight files (run 'make export' to regenerate)
+rtl/weights/conv_weights.svh
+rtl/weights/fc_weights.svh
+
+# Model checkpoint and dataset
+model/mnist_cnn.pth
+model/data/
+model/test_image_q16.npy
+model/test_label.npy
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# CocoTB simulation artifacts
+sim/__pycache__/
+sim/sim_build/
+sim/results.xml
+sim/*.vcd
+sim/*.fst
+sim/*.lxt
+
+# Vivado project (generated — not for version control)
+vivado/*.xpr
+vivado/*.runs/
+vivado/*.gen/
+vivado/*.ip_user_files/
+vivado/*.cache/
+vivado/*.hw/
+vivado/*.sim/
+vivado/*.srcs/
+
+# PYNQ bitstream and hardware handoff (copy from Vivado after build)
+pynq/cnn_overlay.bit
+pynq/cnn_overlay.hwh
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/

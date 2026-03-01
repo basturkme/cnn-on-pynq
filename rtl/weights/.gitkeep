@@ -1,0 +1,9 @@
+# This directory contains auto-generated weight files.
+# Run: make export  (from project root) to generate:
+#   conv_weights.svh  — 4×3×3 conv weights + 4 biases (Q16.16)
+#   fc_weights.svh    — 10×676 FC weights + 10 biases (Q16.16)
+#
+# These files are NOT committed to version control.
+# Add them to .gitignore:
+#   rtl/weights/conv_weights.svh
+#   rtl/weights/fc_weights.svh
