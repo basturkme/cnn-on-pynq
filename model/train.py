@@ -36,7 +36,7 @@ class MnistCNN(nn.Module):
         x = F.relu(self.conv(x))  # (N, 4, 26, 26)
         x = self.pool(x)          # (N, 4, 13, 13)
         x = x.flatten(1)          # (N, 676)
-        x = F.relu(self.fc(x))    # (N, 10)  — ReLU matches RTL neuron output
+        x = self.fc(x)            # (N, 10)  — raw logits for CrossEntropyLoss; RTL applies ReLU in hardware
         return x
 
 

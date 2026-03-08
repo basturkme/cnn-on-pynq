@@ -1,0 +1,55 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Sun Mar  8 20:28:08 2026
+| Host         : LAPTOP-1I11MG07 running 64-bit major release  (build 9200)
+| Command      : report_methodology -file cnn_system_wrapper_methodology_drc_routed.rpt -pb cnn_system_wrapper_methodology_drc_routed.pb -rpx cnn_system_wrapper_methodology_drc_routed.rpx
+| Design       : cnn_system_wrapper
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Fully Routed
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Report Methodology
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: checkpoint_cnn_system_wrapper
+      Design limits: <entire design considered>
+             Max violations: <unlimited>
+             Violations found: 1
++---------+----------+------------------------------+------------+
+| Rule    | Severity | Description                  | Violations |
++---------+----------+------------------------------+------------+
+| LUTAR-1 | Warning  | LUT drives async reset alert | 1          |
++---------+----------+------------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+LUTAR-1#1 Warning
+LUT drives async reset alert  
+LUT cell cnn_system_i/axi_wrapper_0/inst/u_cnn_top/u_fc/u_neuron/result[30]_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) cnn_system_i/axi_wrapper_0/inst/u_cnn_top/FSM_onehot_top_state_r_reg[0]/PRE,
+cnn_system_i/axi_wrapper_0/inst/u_cnn_top/FSM_onehot_top_state_r_reg[1]/CLR,
+cnn_system_i/axi_wrapper_0/inst/u_cnn_top/FSM_onehot_top_state_r_reg[2]/CLR,
+cnn_system_i/axi_wrapper_0/inst/u_cnn_top/FSM_onehot_top_state_r_reg[3]/CLR,
+cnn_system_i/axi_wrapper_0/inst/u_cnn_top/FSM_onehot_top_state_r_reg[4]/CLR,
+cnn_system_i/axi_wrapper_0/inst/u_cnn_top/FSM_onehot_top_state_r_reg[5]/CLR,
+cnn_system_i/axi_wrapper_0/inst/u_cnn_top/busy_reg/CLR,
+cnn_system_i/axi_wrapper_0/inst/u_cnn_top/conv_enable_reg/CLR,
+cnn_system_i/axi_wrapper_0/inst/u_cnn_top/done_reg/CLR,
+cnn_system_i/axi_wrapper_0/inst/u_cnn_top/fc_enable_reg/CLR,
+cnn_system_i/axi_wrapper_0/inst/u_cnn_top/flatten_enable_reg/CLR,
+cnn_system_i/axi_wrapper_0/inst/u_cnn_top/pool_enable_reg/CLR,
+cnn_system_i/axi_wrapper_0/inst/u_cnn_top/u_maxpool/state_r_reg[2]/CLR,
+cnn_system_i/axi_wrapper_0/inst/u_cnn_top/u_maxpool/sub_idx_r_reg[0]/CLR,
+cnn_system_i/axi_wrapper_0/inst/u_cnn_top/u_maxpool/sub_idx_r_reg[1]/CLR
+ (the first 15 of 402 listed). The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+Related violations: <none>
+
+

@@ -1,0 +1,5 @@
+vhdl xil_defaultlib  \
+"../../../bd/cnn_system/ip/cnn_system_rst_ps7_0_10M_0/sim/cnn_system_rst_ps7_0_10M_0.vhd" \
+
+# Do not sort compile order
+nosort

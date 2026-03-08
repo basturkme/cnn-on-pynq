@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Sun Mar  8 20:21:05 2026
+# Process ID: 28444
+# Current directory: D:/Users/mehme/pynq-cnn/vivado/cnn_accelerator/cnn_accelerator.runs/cnn_system_rst_ps7_0_10M_0_synth_1
+# Command line: vivado.exe -log cnn_system_rst_ps7_0_10M_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source cnn_system_rst_ps7_0_10M_0.tcl
+# Log file: D:/Users/mehme/pynq-cnn/vivado/cnn_accelerator/cnn_accelerator.runs/cnn_system_rst_ps7_0_10M_0_synth_1/cnn_system_rst_ps7_0_10M_0.vds
+# Journal file: D:/Users/mehme/pynq-cnn/vivado/cnn_accelerator/cnn_accelerator.runs/cnn_system_rst_ps7_0_10M_0_synth_1\vivado.jou
+# Running On        :LAPTOP-1I11MG07
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26200
+# Processor Detail  :AMD Ryzen 5 4600H with Radeon Graphics         
+# CPU Frequency     :2994 MHz
+# CPU Physical cores:6
+# CPU Logical cores :12
+# Host memory       :7916 MB
+# Swap memory       :10200 MB
+# Total Virtual     :18116 MB
+# Available Virtual :6656 MB
+#-----------------------------------------------------------
+source cnn_system_rst_ps7_0_10M_0.tcl -notrace

@@ -1,0 +1,22 @@
+verilog xil_defaultlib --include "D:/Users/mehme/Vivado/2024.1/data/xilinx_vip/include" --include "../../../../cnn_accelerator.gen/sources_1/bd/cnn_system/ipshared/ec67/hdl" --include "../../../../cnn_accelerator.gen/sources_1/bd/cnn_system/ipshared/b28c/hdl" --include "../../../../cnn_accelerator.gen/sources_1/bd/cnn_system/ipshared/deae/rtl/weights" \
+"../../../bd/cnn_system/ip/cnn_system_processing_system7_0_0/sim/cnn_system_processing_system7_0_0.v" \
+"../../../bd/cnn_system/ip/cnn_system_auto_pc_0/sim/cnn_system_auto_pc_0.v" \
+
+sv xil_defaultlib --include "D:/Users/mehme/Vivado/2024.1/data/xilinx_vip/include" --include "../../../../cnn_accelerator.gen/sources_1/bd/cnn_system/ipshared/ec67/hdl" --include "../../../../cnn_accelerator.gen/sources_1/bd/cnn_system/ipshared/b28c/hdl" --include "../../../../cnn_accelerator.gen/sources_1/bd/cnn_system/ipshared/deae/rtl/weights" \
+"../../../bd/cnn_system/ipshared/deae/rtl/fixedpoint_pkg.sv" \
+"../../../bd/cnn_system/ipshared/deae/rtl/cnn_top.sv" \
+"../../../bd/cnn_system/ipshared/deae/rtl/conv_layer.sv" \
+"../../../bd/cnn_system/ipshared/deae/rtl/fc_layer.sv" \
+"../../../bd/cnn_system/ipshared/deae/rtl/flatten.sv" \
+"../../../bd/cnn_system/ipshared/deae/rtl/maxpool.sv" \
+"../../../bd/cnn_system/ipshared/deae/rtl/neuron.sv" \
+"../../../bd/cnn_system/ipshared/deae/rtl/axi_wrapper.sv" \
+"../../../bd/cnn_system/ip/cnn_system_axi_wrapper_0_0/sim/cnn_system_axi_wrapper_0_0.sv" \
+
+verilog xil_defaultlib --include "D:/Users/mehme/Vivado/2024.1/data/xilinx_vip/include" --include "../../../../cnn_accelerator.gen/sources_1/bd/cnn_system/ipshared/ec67/hdl" --include "../../../../cnn_accelerator.gen/sources_1/bd/cnn_system/ipshared/b28c/hdl" --include "../../../../cnn_accelerator.gen/sources_1/bd/cnn_system/ipshared/deae/rtl/weights" \
+"../../../bd/cnn_system/sim/cnn_system.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

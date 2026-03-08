@@ -15,7 +15,7 @@
 #   make sim_all        — run all simulations in order
 #   make clean          — remove generated files
 
-PYTHON   ?= python3
+PYTHON   ?= python
 MODEL_DIR := model
 SIM_DIR  := sim
 

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Sun Mar  8 20:26:18 2026
+# Process ID: 20108
+# Current directory: D:/Users/mehme/pynq-cnn/vivado/cnn_accelerator/cnn_accelerator.runs/impl_1
+# Command line: vivado.exe -log cnn_system_wrapper.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source cnn_system_wrapper.tcl -notrace
+# Log file: D:/Users/mehme/pynq-cnn/vivado/cnn_accelerator/cnn_accelerator.runs/impl_1/cnn_system_wrapper.vdi
+# Journal file: D:/Users/mehme/pynq-cnn/vivado/cnn_accelerator/cnn_accelerator.runs/impl_1\vivado.jou
+# Running On        :LAPTOP-1I11MG07
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26200
+# Processor Detail  :AMD Ryzen 5 4600H with Radeon Graphics         
+# CPU Frequency     :2994 MHz
+# CPU Physical cores:6
+# CPU Logical cores :12
+# Host memory       :7916 MB
+# Swap memory       :10200 MB
+# Total Virtual     :18116 MB
+# Available Virtual :6243 MB
+#-----------------------------------------------------------
+source cnn_system_wrapper.tcl -notrace
